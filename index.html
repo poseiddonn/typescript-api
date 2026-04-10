@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search Books</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Search for your favorite Author!</h1>
+      </header>
+
+      <main>
+        <section>
+          <form class="searchForm" role="search">
+            <div class="search-bar">
+              <input
+                type="text"
+                id="search"
+                name="search"
+                placeholder="Search..."
+              />
+              <button type="submit" class="search-btn">🔍</button>
+            </div>
+          </form>
+          <div id="error" class="hide">
+            <p>No author found matching that name...</p>
+          </div>
+          <section class="results hide" id="results">
+            <h2>Here is a list of some of their books:</h2>
+            <div class="descriptionBox">
+              <ul class="title"></ul>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+    <script src="./dist/script.js" type="module"></script>
+  </body>
+</html>
